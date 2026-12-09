@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eefbf4;
+  color: #183b2b;
+}
+.remote-card {
+  padding: 18px;
+  border-radius: 10px;
+  background: #dcfce7;
+  border: 1px solid #86efac;
+}

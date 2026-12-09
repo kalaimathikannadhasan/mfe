@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+  color: #202938;
+}
+.container {
+  max-width: 760px;
+  margin: 48px auto;
+  padding: 24px;
+}
+.remote-box {
+  margin-top: 24px;
+  padding: 20px;
+  border: 2px dashed #64748b;
+  border-radius: 12px;
+  background: white;
+}
